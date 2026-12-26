@@ -1,0 +1,21 @@
+Package: keepwake
+Architecture: arm64
+Version: 0.1.0
+Priority: optional
+Section: utils
+Maintainer: Nikhil Rajput <nkr.nikhil.nkr@gmail.com>
+Installed-Size: 15550
+Depends: libc6 (>= 2.35), libgcc-s1, default-logind | logind
+Recommends: libvulkan1, mesa-vulkan-drivers, libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxkbcommon0, libxkbcommon-x11-0, libegl1, libwayland-egl1
+Filename: pool/keepwake_0.1.0_arm64.deb
+Size: 4364896
+SHA256: df453ed5494d076e452be4845864c2a7b45c9db6fbeecee442e425b29beb8bdd
+Homepage: https://github.com/nixrajput/keepwake
+Description: keep the computer awake for a set time
+ keepwake stops the computer from going to sleep while agents, builds or
+ downloads run. Every session ends: after a duration, at a time or when a
+ process exits. The screen can still lock and turn off.
+ .
+ The package has the command line program keepwake and the tray program
+ keepwake-tray.
+

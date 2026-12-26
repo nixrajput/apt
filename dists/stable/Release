@@ -1,0 +1,13 @@
+Acquire-By-Hash: yes
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Sat, 26 Dec 2026 21:29:11 +0000
+Label: nixrajput
+Origin: nixrajput
+Suite: stable
+SHA256:
+ 025b744a4f69420eb30986df834a13694a9e3113e64cb9e5e21f10691de22006              914 main/binary-amd64/Packages
+ 027cc5cc1f909230d7895968302b93b341c5829ee79ece57fb85959d21dcdca3              574 main/binary-amd64/Packages.gz
+ e994f23bb947f0352aa48591c560623cce116a8698aefa1494be5fbcc7228adc              914 main/binary-arm64/Packages
+ 658239f830c6951190564bf1f97b324ae9c91dc1e330cb7c9a80d04944e02e2f              572 main/binary-arm64/Packages.gz
