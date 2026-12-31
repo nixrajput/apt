@@ -5,19 +5,19 @@ Acquire-By-Hash: yes
 Architectures: amd64 arm64
 Codename: stable
 Components: main
-Date: Sat, 26 Dec 2026 21:29:11 +0000
+Date: Thu, 31 Dec 2026 15:53:52 +0000
 Label: nixrajput
 Origin: nixrajput
 Suite: stable
 SHA256:
- 025b744a4f69420eb30986df834a13694a9e3113e64cb9e5e21f10691de22006              914 main/binary-amd64/Packages
- 027cc5cc1f909230d7895968302b93b341c5829ee79ece57fb85959d21dcdca3              574 main/binary-amd64/Packages.gz
- e994f23bb947f0352aa48591c560623cce116a8698aefa1494be5fbcc7228adc              914 main/binary-arm64/Packages
- 658239f830c6951190564bf1f97b324ae9c91dc1e330cb7c9a80d04944e02e2f              572 main/binary-arm64/Packages.gz
+ 991a03273655f8b08ec6f060665b2671d35137f82a6f81c96336dd5296077784             1828 main/binary-amd64/Packages
+ be3c7e3731a82992c880e834678fb39f9eb62086536848476baab214df71cd28              655 main/binary-amd64/Packages.gz
+ 1c49a9c2466b5a7a4ff60f2f6a8f88201f11edcddb34b4977673a0c6d26c5ab2             1828 main/binary-arm64/Packages
+ 7667fb7576ca0dea83942fc17d6f68a206bd39f6b589de4e34d4744233d54576              653 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQSHfJ0Ysi9315MiSAFdZbgK2WJ2mgUCazAxpwAKCRBdZbgK2WJ2
-mp4lAQCMftFqmzxAhLM3qfCdbMyCZw8GKEJEBQJCOgu3b4fSTwEAxQ3rJeb0pyv+
-2PJur7cQe2gvfqtOD9Q3dJyUhlxU8Qw=
-=bQKv
+iHUEARYKAB0WIQSHfJ0Ysi9315MiSAFdZbgK2WJ2mgUCazZ6kAAKCRBdZbgK2WJ2
+mvTuAPwONbDglhH9CCshf3VEccijmTlstcRfhDtBU+pTRGjvWAEAr95tcU3TLluZ
+LX3f1sOptNEpNkid0n/H6K177u3OmQA=
+=jwUB
 -----END PGP SIGNATURE-----
